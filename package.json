@@ -1,0 +1,10 @@
+{
+  "name": "product-engineering-pi",
+  "version": "0.1.0",
+  "description": "Product engineering workflows packaged as Pi skills",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
